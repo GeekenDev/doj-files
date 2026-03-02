@@ -1,0 +1,12 @@
+node_modules/
+.env
+lol.js
+*.tsv
+*.OPT
+*.json
+*.jsonl
+*.txt
+hosting_check_resume.tsv
+*.log
+node_modules
+*.sql
